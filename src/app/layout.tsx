@@ -3,10 +3,12 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "CoverageIQ — Coverage Gap Analysis for Insurance Agents",
-  description: "Professional coverage gap analysis reports with risk scoring, life event triggers, and cross-sell intelligence. $19/mo, not $500+.",
+  description:
+    "Instantly identify coverage gaps in client portfolios. Risk reports, cross-sell recommendations, and coverage scoring for independent insurance agents.",
   openGraph: {
-    title: "CoverageIQ — Close More Policies with Gap Analysis",
-    description: "Show clients exactly what they're missing. Professional coverage gap reports for independent insurance agents.",
+    title: "CoverageIQ — Stop Leaving Money on the Table",
+    description:
+      "Show clients exactly what they're missing. Professional coverage gap analysis for independent insurance agents.",
     type: "website",
   },
 };
@@ -18,9 +20,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="antialiased bg-slate-950 text-white">
-        {children}
-      </body>
+      <body className="antialiased bg-white text-gray-900">{children}</body>
     </html>
   );
 }
